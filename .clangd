@@ -1,0 +1,12 @@
+# STM32Cube universal toolchain: generated file
+CompileFlags:
+  Add:
+    - --target=arm-none-eabi
+    - -mcpu=cortex-m3
+    - -mthumb
+    - -isystem
+    - D:/arm/gcc-13.3/bin/../lib/gcc/arm-none-eabi/13.3.1/include
+    - -isystem
+    - D:/arm/gcc-13.3/bin/../lib/gcc/arm-none-eabi/13.3.1/include-fixed
+    - -isystem
+    - D:/arm/gcc-13.3/arm-none-eabi/include

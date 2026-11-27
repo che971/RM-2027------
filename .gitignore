@@ -1,0 +1,14 @@
+
+
+build/
+cmake-build-debug/
+.idea/
+.cube-tool-backup/
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+debug.gdb
+
